@@ -246,9 +246,7 @@ export default function Page() {
 
           <div>
             <Heading>Profile</Heading>
-            <p className="text-[11.5px] leading-relaxed text-slate-700">
-              Full-stack developer who designs, builds and deploys complete web apps, from the database to a live site. I have built and deployed four projects with role-based access, secure authentication, scheduling logic, automated tests and AI features. Open to freelance, remote and junior roles, and to clients or investors interested in my projects.
-            </p>
+            <p className="text-[11.5px] leading-relaxed text-slate-700">GPS data control specialist with experience in GPS-based fleet monitoring and safety reporting (2020-2023): reviewing daily trip reports for about 120 vehicles, spotting safety and compliance concerns, and documenting issues for management follow-up. Also a full-stack developer who designs, builds and deploys web apps from the database to a live site, with four projects covering role-based access, secure authentication, scheduling logic, automated tests and AI features. Open to GPS and data-control roles, and to freelance, remote and junior development roles.</p>
 
             <Heading>Professional Experience</Heading>
             <div className="space-y-5">
