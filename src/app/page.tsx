@@ -192,7 +192,7 @@ export default function Page() {
       <div className="mx-auto max-w-[1000px] rounded-2xl bg-white px-6 py-8 shadow-2xl sm:px-6 md:px-6 print:rounded-none print:shadow-none">
         <header className="text-center">
           <div className="mb-3 flex justify-end print:hidden"><DownloadPdfButton /></div>
-          <h1 className="text-3xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-4xl">Full-Stack Developer</h1>
+          <h1 className="text-3xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-4xl">GPS Data Control</h1>
           <p className="mt-1 text-base font-medium uppercase tracking-[0.2em] text-blue-500">Natinael Ejeta</p>
           <div className="mx-auto my-3 h-4 w-px bg-slate-300" />
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[11px] text-slate-500">
