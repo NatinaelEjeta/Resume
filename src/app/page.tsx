@@ -192,7 +192,7 @@ export default function Page() {
       <div className="mx-auto max-w-[1000px] rounded-2xl bg-white px-6 py-8 shadow-2xl sm:px-6 md:px-6 print:rounded-none print:shadow-none">
         <header className="text-center">
           <div className="mb-3 flex justify-end print:hidden"><DownloadPdfButton /></div>
-          <h1 className="text-3xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-4xl">GPS Data Control</h1>
+          <h1 className="text-3xl font-extrabold uppercase tracking-wide text-slate-900 sm:text-4xl">Full-Stack Developer</h1>
           <p className="mt-1 text-base font-medium uppercase tracking-[0.2em] text-blue-500">Natinael Ejeta</p>
           <div className="mx-auto my-3 h-4 w-px bg-slate-300" />
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[11px] text-slate-500">
@@ -246,7 +246,7 @@ export default function Page() {
 
           <div>
             <Heading>Profile</Heading>
-            <p className="text-[11.5px] leading-relaxed text-slate-700">GPS data control specialist with experience in GPS-based fleet monitoring and safety reporting (2020-2023): reviewing daily trip reports for about 120 vehicles, spotting safety and compliance concerns, and documenting issues for management follow-up. Also a full-stack developer who designs, builds and deploys web apps from the database to a live site, with four projects covering role-based access, secure authentication, scheduling logic, automated tests and AI features. Open to GPS and data-control roles, and to freelance, remote and junior development roles.</p>
+            <p className="text-[11.5px] leading-relaxed text-slate-700">Full-stack developer who designs, builds and deploys complete web apps, from the database to a live site. I have built and deployed four projects with role-based access, secure authentication, scheduling logic, automated tests and AI features. Before moving into development, I spent three years in GPS data control (2020-2023), reviewing daily trip reports and documenting safety and compliance issues, which built my attention to detail and careful record handling. Open to freelance, remote and junior roles, and to clients or investors interested in my projects.</p>
 
             <Heading>Professional Experience</Heading>
             <div className="space-y-5">
