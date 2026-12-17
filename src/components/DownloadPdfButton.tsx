@@ -24,7 +24,7 @@ export default function DownloadPdfButton() {
         Download Resume
       </button>
       <a
-        href="/Natinael_Ejeta_Resume_with_Documents.pdf?v=1797329720"
+        href="/Natinael_Ejeta_Resume_with_Documents.pdf?v=1797490625"
         download="Natinael_Ejeta_Resume_with_Documents.pdf"
         className={`${cls} border border-blue-600 bg-white text-blue-700 hover:bg-blue-50`}
       >
