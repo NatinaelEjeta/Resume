@@ -210,7 +210,7 @@ function ProjectItem({ p }: { p: (typeof projects)[number] }) {
         <span className="text-[10.5px] font-semibold">
           {p.live && <a href={p.live} className="text-blue-600 hover:underline">Live demo</a>}
           {p.live && p.code && <span className="mx-1.5 text-slate-300">|</span>}
-          {p.code && {p.code && <a href={p.code} className="text-blue-600 hover:underline">Code</a>}}
+          {p.code && <a href={p.code} className="text-blue-600 hover:underline">Code</a>}
         </span>
       </div>
       <p className="text-[11px] text-blue-600">{p.stack}</p>
