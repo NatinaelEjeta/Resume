@@ -43,7 +43,7 @@ const jobs = [
     date: "2025 - Present",
     bullets: [
       "Design, build and deploy complete web apps with Next.js, TypeScript, Prisma and PostgreSQL.",
-      "Built and deployed five projects (see Projects below).",
+      "Built and deployed seven projects (see Projects below).",
       "Looking for clients and investors for my projects.",
     ],
   },
@@ -130,6 +130,26 @@ const projects = [
       "Demo accounts on the login page so visitors can try it right away.",
     ],
   },
+  {
+    name: "EGYG Website (Ethiopian Global Youth Group)",
+    stack: "Web app, deployed on Vercel",
+    live: "https://egyg.vercel.app",
+    bullets: [
+      "Built a website for the Ethiopian Global Youth Group with a 3D scroll animation driven by an image sequence.",
+      "Presents the group's vision, mission and goals as text sections.",
+      "Added click-to-zoom so visitors can look closely at the images.",
+    ],
+  },
+  {
+    name: "WasteLink (MVP)",
+    stack: "TypeScript, Prisma, Vercel",
+    live: "https://wastelink-psi.vercel.app",
+    bullets: [
+      "Built an MVP with a chat bot, an admin dashboard and a Prisma database.",
+      "Deployed the API and dashboard on Vercel, with a script to register the bot's webhook.",
+      "Stores uploaded images, with seed data for testing.",
+    ],
+  },
 ];
 
 const availability = [
@@ -189,8 +209,8 @@ function ProjectItem({ p }: { p: (typeof projects)[number] }) {
         <h3 className="text-[13px] font-bold text-slate-900">{p.name}</h3>
         <span className="text-[10.5px] font-semibold">
           {p.live && <a href={p.live} className="text-blue-600 hover:underline">Live demo</a>}
-          {p.live && <span className="mx-1.5 text-slate-300">|</span>}
-          <a href={p.code} className="text-blue-600 hover:underline">Code</a>
+          {p.live && p.code && <span className="mx-1.5 text-slate-300">|</span>}
+          {p.code && {p.code && <a href={p.code} className="text-blue-600 hover:underline">Code</a>}}
         </span>
       </div>
       <p className="text-[11px] text-blue-600">{p.stack}</p>
@@ -259,7 +279,7 @@ export default function Page() {
 
           <div>
             <Heading>Profile</Heading>
-            <p className="text-[11.5px] leading-relaxed text-slate-700">Full-stack developer who designs, builds and deploys complete web apps, from the database to a live site. I have built and deployed five projects with role-based access, secure authentication, scheduling logic, automated tests and AI features. Open to freelance, remote and junior roles, and to clients or investors interested in my projects.</p>
+            <p className="text-[11.5px] leading-relaxed text-slate-700">Full-stack developer who designs, builds and deploys complete web apps, from the database to a live site. I have built and deployed seven projects with role-based access, secure authentication, scheduling logic, automated tests and AI features. Open to freelance, remote and junior roles, and to clients or investors interested in my projects.</p>
 
             <Heading>Professional Experience</Heading>
             <div className="space-y-5">
