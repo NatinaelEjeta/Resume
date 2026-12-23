@@ -43,7 +43,7 @@ const jobs = [
     date: "2025 - Present",
     bullets: [
       "Design, build and deploy complete web apps with Next.js, TypeScript, Prisma and PostgreSQL.",
-      "Built and deployed four projects (see Projects below).",
+      "Built and deployed five projects (see Projects below).",
       "Looking for clients and investors for my projects.",
     ],
   },
@@ -72,7 +72,7 @@ const projects = [
   {
     name: "Clinic Appointment Booking System",
     stack: "Next.js, TypeScript, Prisma, PostgreSQL, Vitest",
-    live: "https://clinic-booking-system-kappa.vercel.app",
+    live: "https://clinic-booking-system2.vercel.app",
     code: "https://github.com/NatinaelEjeta/clinic-booking-system",
     bullets: [
       "Patients choose a service, doctor, date and time, with separate roles for patients, doctors and admins.",
@@ -108,6 +108,7 @@ const projects = [
   {
     name: "ReplyMate AI (in development)",
     stack: "Next.js 16, TypeScript, Prisma, Auth.js, OpenAI, Resend",
+    live: "https://smart-ai-reply-two.vercel.app",
     code: "https://github.com/NatinaelEjeta/Smart-Ai-Reply",
     bullets: [
       "Multi-tenant inbox that suggests AI replies; nothing is sent without explicit user approval, which is recorded in the database.",
@@ -115,6 +116,18 @@ const projects = [
       "Reply preferences: 8 tones, 3 variants, English, Oromo and Amharic.",
       "Encrypted platform tokens at rest (AES-256-GCM) and wrote tests proving cross-tenant data isolation.",
       "Treats customer messages as untrusted input to guard against prompt injection.",
+    ],
+  },
+  {
+    name: "InvoiceFlow",
+    stack: "TypeScript, Vercel",
+    live: "https://invoiceflow-three-self.vercel.app",
+    code: "https://github.com/NatinaelEjeta/invoiceflow",
+    bullets: [
+      "Multi-tenant invoicing app where each workspace has its own clients, invoices and payments.",
+      "Invoices with sequential numbering, PDF export and a public share link.",
+      "Owner and member roles, with FREE and PRO plan limits.",
+      "Demo accounts on the login page so visitors can try it right away.",
     ],
   },
 ];
@@ -246,7 +259,7 @@ export default function Page() {
 
           <div>
             <Heading>Profile</Heading>
-            <p className="text-[11.5px] leading-relaxed text-slate-700">Full-stack developer who designs, builds and deploys complete web apps, from the database to a live site. I have built and deployed four projects with role-based access, secure authentication, scheduling logic, automated tests and AI features. Open to freelance, remote and junior roles, and to clients or investors interested in my projects.</p>
+            <p className="text-[11.5px] leading-relaxed text-slate-700">Full-stack developer who designs, builds and deploys complete web apps, from the database to a live site. I have built and deployed five projects with role-based access, secure authentication, scheduling logic, automated tests and AI features. Open to freelance, remote and junior roles, and to clients or investors interested in my projects.</p>
 
             <Heading>Professional Experience</Heading>
             <div className="space-y-5">
